@@ -7,7 +7,7 @@
   <meta name="color-scheme" content="light">
   <title>Israel Ogwu</title>
   <meta name="description"
-    content="Israel Ogwu works at the intersection of AI and computer security. Senior at the University of Maryland, building in AI security and researching MCP exploitability.">
+    content="Israel Ogwu works at the intersection of AI security and AI safety. Senior at the University of Maryland, researching how AI agents get tricked into doing things they shouldn't.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:ital,wght@0,400;0,500;0,700;1,400&display=swap"
@@ -337,9 +337,9 @@
       <nav aria-label="Sections">
         <ul>
           <li><a href="#about">About</a></li>
-          <li><a href="#projects">Projects</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#research">Research</a></li>
+          <li><a href="#projects">Projects</a></li>
           <li><a href="#community">Community</a></li>
         </ul>
       </nav>
@@ -358,66 +358,11 @@
         <p>Most of my time goes to one question: what happens when an AI gets tools and credentials, and how do you
           limit the damage when it goes wrong.</p>
         <p>I'm a senior at the University of Maryland.</p>
-        <p>I'm currently building Warden and doing research in <a href="https://www.cs.umd.edu/~tomg/">Tom
-            Goldstein</a>'s lab on MCP exploitability and MCP viruses.</p>
+        <p>I'm currently in <a href="https://www.cs.umd.edu/~tomg/">Tom Goldstein</a>'s lab, researching how to
+          trick AI agents into doing things they're not supposed to do and measuring evaluation awareness.</p>
         <p>I like ambitious problems.</p>
         <p><b>After all, there has never been a better time to have a problem.</b></p>
         <p>I'm an <a href="https://claude.com/programs/campus">Anthropic Campus Ambassador</a>.</p>
-      </section>
-
-      <section id="projects">
-        <h2>Projects</h2>
-        <div class="list">
-
-          <div class="item">
-            <div class="when">2026</div>
-            <div class="what">
-              <h3><a href="https://github.com/israelo19/promptguard">PromptGuard</a></h3>
-              <p>An open-source prompt injection benchmark: 148 attack techniques across 23 categories, run against 16
-                defenses. The question was which defenses hold against which classes of injection, and where they fail
-                together.</p>
-              <p class="links"><a href="https://github.com/israelo19/promptguard">code</a></p>
-            </div>
-          </div>
-
-          <div class="item">
-            <div class="when">2026, ongoing</div>
-            <div class="what">
-              <h3><a href="https://github.com/israelo19/warden">Warden</a></h3>
-              <p>A runtime policy layer for sandboxed AI agents. It mediates every outbound network request, validates
-                the artifacts an agent writes before anything downstream runs them, and gives the agent a short-lived,
-                narrowly scoped identity. Built on gVisor and Firecracker, with Terraform for the infrastructure around
-                it.</p>
-              <p>So far: across 25 trials per condition, egress mediation cut the unauthorized-egress rate by 74% versus
-                gVisor's default isolation alone. Next is an adversarial control evaluation against an agent that is
-                explicitly trying to get out.</p>
-              <p class="links"><a href="https://github.com/israelo19/warden">code</a></p>
-            </div>
-          </div>
-
-          <div class="item">
-            <div class="when">Spring 2026</div>
-            <div class="what">
-              <h3><a href="https://github.com/HackedRico/obv-nara-box">NARA</a></h3>
-              <p>An autonomous red team platform built with teammates at BitCamp 2026. A Scanner maps a target's
-                surface, a Planner turns findings into an attack plan, and an Exploiter carries it out. Won the
-                Neelbauer Agent Revolution Award and Best Champion of Open Source.</p>
-              <p class="links"><a href="https://github.com/HackedRico/obv-nara-box">code</a></p>
-            </div>
-          </div>
-
-          <div class="item">
-            <div class="when">Sept 2026</div>
-            <div class="what">
-              <h3>Mayday</h3>
-              <p>An AI emergency dispatcher built with a team of four at HopHacks 2026. It watches a bystander through
-                their phone camera and coaches them through CPR or severe-bleeding first aid, out loud, until EMS
-                arrives. React, MediaPipe, ElevenLabs, Gemini.</p>
-            </div>
-          </div>
-
-        </div>
-        <p class="more">More on <a href="https://github.com/israelo19">GitHub</a>.</p>
       </section>
 
       <section id="experience">
@@ -444,11 +389,12 @@
           </div>
 
           <div class="item">
-            <div class="when">Sept 2024<br>to May 2026</div>
+            <div class="when">June 2024<br>to May 2026</div>
             <div class="what">
-              <h3>S.S. Papadopoulos &amp; Associates, Co-op</h3>
-              <p>Built a retrieval-augmented generation pipeline on PostgreSQL with pgvector and on-premises language
-                models.</p>
+              <h3>S.S. Papadopoulos &amp; Associates</h3>
+              <p>Software Engineer Intern, June to Aug 2024. Worked on optimizing Fortran algorithms.</p>
+              <p>Co-op, Sept 2024 to May 2026. Built a retrieval-augmented generation pipeline on PostgreSQL with
+                pgvector and on-premises language models.</p>
             </div>
           </div>
 
@@ -461,13 +407,68 @@
           <div class="item">
             <div class="when">2026, ongoing</div>
             <div class="what">
-              <h3>MCP exploitability</h3>
-              <p>With <a href="https://www.cs.umd.edu/~tomg/">Tom Goldstein</a>'s group at the University of Maryland's
-                Machine Learning Center. What an attacker-controlled tool server can induce a model to do, and which
-                signals of that survive across models.</p>
+              <h3><a href="https://www.cs.umd.edu/~tomg/">Tom Goldstein</a>'s lab, University of Maryland</h3>
+              <p>Researching how to trick AI agents into doing things they're not supposed to do, and measuring
+                evaluation awareness.</p>
             </div>
           </div>
         </div>
+      </section>
+
+      <section id="projects">
+        <h2>Projects</h2>
+        <div class="list">
+
+          <div class="item">
+            <div class="when">Fall 2026</div>
+            <div class="what">
+              <h3>PreVent</h3>
+              <p>Autonomous red teaming for hospital hardware. It scans a device's firmware, spins up an agent for each
+                finding to write and send an exploit, then re-sends the payload after patching to confirm the fix held,
+                with every agent's actions visible to the person running it. Built with a team and demoed against a
+                ventilator I built from scratch.</p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="when">2026, paused</div>
+            <div class="what">
+              <h3><a href="https://github.com/israelo19/warden">Warden</a></h3>
+              <p>A runtime policy layer for sandboxed AI agents. It mediates every outbound network request, validates
+                the artifacts an agent writes before anything downstream runs them, and gives the agent a short-lived,
+                narrowly scoped identity. Built on gVisor and Firecracker, with Terraform for the infrastructure around
+                it.</p>
+              <p>So far: across 25 trials per condition, egress mediation cut the unauthorized-egress rate by 74% versus
+                gVisor's default isolation alone. Planned: an adversarial control evaluation against an agent that is
+                explicitly trying to get out.</p>
+              <p class="links"><a href="https://github.com/israelo19/warden">code</a></p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="when">2026</div>
+            <div class="what">
+              <h3><a href="https://github.com/israelo19/promptguard">PromptGuard</a></h3>
+              <p>An open-source prompt injection benchmark: 148 attack techniques across 23 categories, run against 16
+                defenses. The question was which defenses hold against which classes of injection, and where they fail
+                together.</p>
+              <p class="links"><a href="https://github.com/israelo19/promptguard">code</a></p>
+            </div>
+          </div>
+
+          <div class="item">
+            <div class="when">Spring 2026</div>
+            <div class="what">
+              <h3><a href="https://github.com/HackedRico/obv-nara-box">NARA</a></h3>
+              <p>An autonomous red team platform built with teammates at BitCamp 2026. A Scanner maps a target's
+                surface, a Planner turns findings into an attack plan, and an Exploiter carries it out. Won the
+                Neelbauer Agent Revolution Award and Best Champion of Open Source.</p>
+              <p class="links"><a href="https://github.com/HackedRico/obv-nara-box">code</a></p>
+            </div>
+          </div>
+
+        </div>
+        <p class="more">More on <a href="https://github.com/israelo19">GitHub</a>.</p>
       </section>
 
       <section id="community">
@@ -482,8 +483,8 @@
           <div class="item">
             <div class="when"></div>
             <div class="what">
-              <h3>President, Claude Builder Club at Maryland</h3>
-              <p>Founded it. The largest AI building community at Maryland, 700+ members. We teach students to build
+              <h3>Founder and President, Claude Builder Club at Maryland</h3>
+              <p>The largest AI building community at Maryland, 700+ members. We teach students to build
                 with AI. Ran a 400-person spring hackathon.</p>
             </div>
           </div>
