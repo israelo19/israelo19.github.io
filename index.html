@@ -27,6 +27,7 @@
       --ink: #1B1B1A;
       --muted: #767470;
       --rule: #E8E7E3;
+      --divider: #D6D5D0;
       --link: #1F6F52;
     }
 
@@ -112,6 +113,16 @@
       aside {
         position: sticky;
         top: 72px;
+      }
+
+      aside::after {
+        content: "";
+        position: absolute;
+        top: 6px;
+        bottom: 6px;
+        right: -48px;
+        width: 1px;
+        background: var(--divider);
       }
     }
 
@@ -385,7 +396,7 @@
               <h3>Microsoft, Software Engineering Intern</h3>
               <p>IAM Protect. Built the MAP Portal and drove least-privilege access across 31 Azure subscriptions.</p>
               <p>On the side, a pentest of Clarity Agent for the AEGIS AI safety team: seven findings,
-                coordinated disclosure, two merged fixes.</p>
+                coordinated disclosure, two merged PRs.</p>
             </div>
           </div>
 
@@ -447,7 +458,7 @@
               <p>Autonomous red teaming for hospital hardware. It scans a device's firmware, spins up an agent for each
                 finding to write and send an exploit, then re-sends the payload after patching to confirm the fix held,
                 with every agent's actions visible to the person running it. Built with a team and demoed against a
-                ventilator I built from scratch. Won two tracks at Cal Hacks 13.0, including Best Security Hack.</p>
+                ventilator stand-in I built from scratch. Won two tracks at Cal Hacks 13.0, including Best Security Hack.</p>
               <p class="links"><a href="https://github.com/israelo19/PreVent">code</a></p>
             </div>
           </div>
@@ -456,13 +467,15 @@
             <div class="when">2026, paused</div>
             <div class="what">
               <h3><a href="https://github.com/israelo19/warden">Warden</a></h3>
-              <p>A runtime policy layer for sandboxed AI agents. It mediates every outbound network request, validates
-                the artifacts an agent writes before anything downstream runs them, and gives the agent a short-lived,
-                narrowly scoped identity. Built on gVisor and Firecracker, with Terraform for the infrastructure around
-                it.</p>
-              <p>So far: across 25 trials per condition, egress mediation cut the unauthorized-egress rate by 74% versus
-                gVisor's default isolation alone. Planned: an adversarial control evaluation against an agent that is
-                explicitly trying to get out.</p>
+              <p>A runtime policy layer for sandboxed AI agents. The design mediates every outbound network request,
+                validates the artifacts an agent writes before anything downstream runs them, and gives the agent a
+                short-lived, narrowly scoped identity. Built on gVisor and Firecracker, with Terraform for the
+                infrastructure around it.</p>
+              <p>Built so far: a deny-by-default egress proxy that sits outside the sandbox, a policy matcher over
+                host, port, method and path with passing unit tests, Terraform for an isolated evaluation VM, and the
+                evaluation harness. Next: the full run measuring unauthorized egress against gVisor's default isolation
+                alone, then an adversarial control evaluation against an agent that is explicitly trying to get
+                out.</p>
               <p class="links"><a href="https://github.com/israelo19/warden">code</a></p>
             </div>
           </div>
